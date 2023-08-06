@@ -8,4 +8,4 @@ My ERD includes 7 tables: City, Location, Country, Continent, EarthquakeDetails,
 - EarthquakeDetails to Network: Many-to-One
 - EarthquakeDetails to MagType: Many-to-One
 
-![ERD Diagram](earthquake_erd.png)
+![ERD Diagram](earthquake_erd.png)![](earthquake_erd.png)
