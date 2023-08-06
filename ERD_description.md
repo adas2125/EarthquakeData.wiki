@@ -5,7 +5,9 @@ My ERD includes 7 tables: City, Location, Country, Continent, EarthquakeDetails,
 - City to Country: Many-to-One
 - Country to Continent: Many-to-One
 - EarthquakeDetails to Location: Many-to-One
-- EarthquakeDetails to Network: Many-to-One
+- EarthquakeDetails to Network: Many-to-
+<img width="603" alt="earthquake_erd" src="https://github.com/adas2125/EarthquakeData/assets/86209479/0b3d0b86-2673-4c91-9692-a0aedbd36f3a">
+One
 - EarthquakeDetails to MagType: Many-to-One
 
 ![ERD Diagram](earthquake_erd.png)![](earthquake_erd.png)
