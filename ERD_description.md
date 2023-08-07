@@ -9,3 +9,7 @@ My ERD includes 7 tables: City, Location, Country, Continent, EarthquakeDetails,
 - EarthquakeDetails to MagType: Many-to-One
 
 <img width="603" alt="earthquake_erd" src="https://github.com/adas2125/EarthquakeData/blob/main/earthquake_erd.png">
+
+Below is a link to the .mwb file used to create the erd diagram. This file is also available in the main GitHub repository.
+[model_earthquake.mwb]("https://github.com/adas2125/EarthquakeData/blob/main/model_earthquake.mwb")
+
