@@ -3,7 +3,7 @@ I used MySQL Workbench's ‘Table Data Import Wizard’ Tool to load the CSV fil
 
 ## Data Preparation
 ### Pre-import Changes
-Before importing the CSV file into Workbench, I ensured all characters were Unicode compatible. Unsupported characters, especially accented ones, were substituted with ‘?’. This was the only pre-import modification. The script that handles this can be found [here]("https://github.com/adas2125/EarthquakeData/blob/main/normalize_input.py")
+Before importing the CSV file into Workbench, I ensured all characters were Unicode compatible. Unsupported characters, especially accented ones, were substituted with ‘?’. This was the only pre-import modification. The script that handles this can be found [here](https://github.com/adas2125/EarthquakeData/blob/main/normalize_input.py)
 
 ### Post-import Changes
 #### Date Reformatting
