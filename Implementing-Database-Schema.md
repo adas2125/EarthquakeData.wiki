@@ -1,4 +1,4 @@
-To structure the database, a SQL script was created and executed. The script to create the schema is linked here. Below, is a visual representation and description of the implemented schema:
+To structure the database, a SQL script was created and executed. The script to create the schema is linked [here](https://github.com/adas2125/EarthquakeData/blob/main/earthquake_schema.sql). Below, is a visual representation and description of the implemented schema:
 
 **Entity-Relationship (ER) Diagram:** Using MySQL Workbench 'Reverse Engineer' feature, I captured the designed schema of the database. This visual representation aligns closely with the initial plan, with the exception of a few variable types. Below is the embedded screenshot.
 
