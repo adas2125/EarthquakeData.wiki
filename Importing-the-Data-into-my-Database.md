@@ -116,7 +116,7 @@ Query Description: The mechanics of this query are similar to extracting the dis
 
 
 ### Data Decomposition
-After cleaning the data with newly extracted attributes, I used `INSERT INTO` SQL commands to insert data into the decomposed tables: Continent, Country, City, Location, MagnitudeType, Network, EarthquakeDetails. The cleaned dataset can be found [here](https://github.com/adas2125/EarthquakeData/blob/main/mod_earthquakes.csv).
+I decomposed the data after importing into MySQL Workbench. After cleaning the data with newly extracted attributes, I used `INSERT INTO` SQL commands to insert data into the decomposed tables: Continent, Country, City, Location, MagnitudeType, Network, EarthquakeDetails. The cleaned dataset can be found [here](https://github.com/adas2125/EarthquakeData/blob/main/mod_earthquakes.csv).
 
 #### Inserting into Continent Table
 I inserted all of the distinct continent names from our cleaned dataset. The auto-incrementing takes care of the `continent_id`.
