@@ -119,6 +119,7 @@ Query Description: The mechanics of this query are similar to extracting the dis
 After cleaning the data with newly extracted attributes, I used `INSERT INTO` SQL commands to insert data into the decomposed tables: Continent, Country, City, Location, MagnitudeType, Network, EarthquakeDetails. The cleaned dataset can be found [here](https://github.com/adas2125/EarthquakeData/blob/main/mod_earthquakes.csv).
 
 #### Inserting into Continent Table
+I inserted all of the distinct continent names from our cleaned dataset. The auto-incrementing takes care of the `continent_id`.
 ```sql
 INSERT INTO Continent (continent_name)
 SELECT DISTINCT continent
@@ -126,14 +127,16 @@ FROM mod_earthquakes;
 ```
 
 #### Inserting into Country Table
+I join the cleaned table with the `Continent` table created in the previous step to collect distinct countries and continents. As before, the auto-incrementing takes care of the `country_id`.
 ```sql
 INSERT INTO Country (country_name, continent_id)
 SELECT DISTINCT m.country, c.continent_id
 FROM mod_earthquakes AS m
-JOIN Continent c ON m.continent = c.continent_name;
+JOIN Continent AS c ON m.continent = c.continent_name;
 ```
 
 #### Inserting into City Table
+This follows the same structure with creating the `Country` table.
 ```sql
 INSERT INTO City (city_name, country_id)
 SELECT DISTINCT m.city, c.country_id
@@ -142,6 +145,7 @@ JOIN Country c ON m.country = c.country_name;
 ```
 
 #### Inserting into Location Table
+This follows the same structure with creating the `City` table.
 ```sql
 INSERT INTO Location (latitude, longitude, city_id)
 SELECT DISTINCT m.latitude, m.longitude, c.city_id
@@ -150,6 +154,7 @@ JOIN City c ON m.city = c.city_name;
 ```
 
 #### Inserting into MagnitudeType Table
+This follows the same structure with creating the `Continent` table.
 ```sql
 INSERT INTO MagnitudeType (magType)
 SELECT DISTINCT magType
@@ -157,6 +162,7 @@ FROM mod_earthquakes;
 ```
 
 #### Inserting into Network Table
+This follows the same structure with creating the `MagnitudeType` table.
 ```sql
 INSERT INTO Network (net)
 SELECT DISTINCT net
