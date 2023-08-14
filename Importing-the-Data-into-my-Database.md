@@ -54,7 +54,7 @@ WHERE e1.event_id <> e2.max_event_id
 ORDER BY e1.title, e1.event_id;
 ```
 
-**Query Description:** The above query contains a subquery. The subquery returns a title and the maximum event_id for that title if there were multiple event_ids corresponding to that title, indicating the pressence of duplicates. The query joins the results of the subquery with the event_ids of the original table. The event ids returned are those that needed to be deleted. In other words, those that were already present in the dataset (e.g. in the subquery).
+**Query Description:** The above query contains a subquery. The subquery returns a title and the maximum event_id for that title if there were multiple event_ids corresponding to that title, indicating the presence of duplicates. The query joins the results of the subquery with the event_ids of the original table. The event ids returned are those that need to be deleted i.e. those that were present in the dataset, but not returned by the subquery.
 
 #### City and Country Attribute Extraction
 *   I created City and Country attributes by Parsing the Location
