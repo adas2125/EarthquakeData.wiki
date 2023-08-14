@@ -112,7 +112,7 @@ SET direction_from_location =
         ELSE NULL
     END;
 ```
-Query Description: The mechanics of this query are similar to extracting the distance, so I will move on to an example. We take the same title: `M 7.3 - 205 km ESE of Neiafu, Tonga`. As described above, the title matches the REGEX pattern. The inner `SUBSTRING_INDEX` takes everything to the left of `km`, which corresponds to `ESE of Neiafu, Tonga`. The outer `SUBSTRING_INDEX` takes everything to the left of `of` which is `ESE`. This corresponds to the direction.
+Query Description: The mechanics of this query are similar to extracting the distance, so I will move on to an example. We take the same title: `M 7.3 - 205 km ESE of Neiafu, Tonga`. As described above, the title matches the REGEX pattern. The inner `SUBSTRING_INDEX` takes everything to the right of `km`, which corresponds to `ESE of Neiafu, Tonga`. The outer `SUBSTRING_INDEX` takes everything to the left of `of` which is `ESE`. This corresponds to the direction.
 
 
 ### Data Decomposition
