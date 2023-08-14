@@ -8,4 +8,4 @@ To structure the database, a SQL script was created and executed. The script to 
 
 <img width="603" alt="earthquake_erd" src="https://github.com/adas2125/EarthquakeData/blob/main/tabular_view_erd.png">
 
-In summary, the database schema has been successfully implemented. The screenshots above provide an overview of the design and layout of the schema, aligning closely with our initial design objectives.
+In summary, the database schema has been successfully implemented. The screenshots above provide an overview of the design and layout of the schema, aligning closely with my initial design objectives.
