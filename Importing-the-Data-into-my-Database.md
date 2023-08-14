@@ -184,3 +184,4 @@ JOIN Location AS l ON (m.latitude = l.latitude AND m.longitude = l.longitude)
 JOIN MagnitudeType as mt ON m.magType = mt.magType
 JOIN Network n ON m.net = n.net;
 ```
+### The decomposed tables can be found [here](https://github.com/adas2125/EarthquakeData/tree/main/Decomposed%20Tables)
