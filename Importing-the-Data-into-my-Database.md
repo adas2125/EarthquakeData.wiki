@@ -1,5 +1,5 @@
 ## Import Method Description
-I used MySQL Workbench's `Table Data Import Wizard` Tool to load the CSV file. All data cleaning was executed using MySQL Workbench.
+I used MySQL Workbench's `Table Data Import Wizard` Tool to load the CSV file. All data cleaning was executed using MySQL Workbench. Thus the import code is not relevant to this project.
 
 ## Data Preparation
 ### Pre-import Changes
