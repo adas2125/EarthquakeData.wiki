@@ -25,7 +25,7 @@ Below is a screenshot of some of the results
 <img width="603" alt="query_result" src="https://github.com/adas2125/EarthquakeData/blob/main/query_results.png">
 
 ### Brief Description of the Findings
-I noticed that the top 3 places where the above event occurred was in Chile, Indonesia, and the South Sandwhich Islands. I found this using an adjustment of the previous query.
+I noticed that the top 3 places where the above event occurred was in Chile, Indonesia, and the Philippines. I found this using an adjustment of the previous query.
 ```sql
 SELECT DISTINCT country_name, COUNT(country_name)
 FROM EarthquakeDetails AS ed
