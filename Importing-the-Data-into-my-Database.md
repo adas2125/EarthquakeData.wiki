@@ -105,7 +105,7 @@ Query Description: If the the title followed the format (as outlined by the REGE
 
 *   Extracting Direction from Title
 ```sql
-UPDATE earthquakes
+UPDATE mod_earthquakes
 SET direction_from_location =
     CASE
         WHEN title REGEXP '[0-9]+ ?km [NSEW]{1,3} of' THEN
