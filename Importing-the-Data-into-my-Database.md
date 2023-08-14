@@ -6,7 +6,7 @@ I used MySQL Workbench's `Table Data Import Wizard` Tool to load the CSV file. A
 I updated the data in CSV before importing into MySQL Workbench. Before importing the CSV file into Workbench, I ensured all characters were Unicode compatible. Unsupported characters, especially accented ones, were substituted with ‘?’. This was the only pre-import modification. The script that handles this can be found [here](https://github.com/adas2125/EarthquakeData/blob/main/normalize_input.py).
 
 ### Post-import Changes
-I had to make several data changes after importing the data into MySQL Workbench due to address many issues outlined before. A common issue was that many attributes that were in the proposed ERD diagram in Benchmark 1 were not yet extracted in the original dataset. Thus, decomposing the data directly was not possible. Below, I have described the issues and my solutions in more detail.
+I had to make several data changes after importing the data into MySQL Workbench to address many issues outlined below. A common issue was that many attributes that were in the proposed ERD diagram in Benchmark 2 were not yet extracted in the original dataset. Thus, decomposing the data directly was not possible. Below, I have described the issues and my solutions in more detail.
 #### Date Reformatting
 *   I added a new date_time_formatted column to the dataset
 ```sql
