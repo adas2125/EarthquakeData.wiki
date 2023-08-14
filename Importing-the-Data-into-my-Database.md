@@ -170,6 +170,7 @@ FROM mod_earthquakes;
 ```
 
 #### Inserting into EarthquakeDetails Table
+Many of the columns present in `EarthquakesDetails` comes from the cleaned dataset itself. There are three columns: `location_id`, `magType_id`, and `net_id` that come from other datasets. I joined these tables with the cleaned table based on distinguishing attributes and selected the attribute that were planned for the `EarthquakeDetails` table.
 ```sql
 INSERT INTO EarthquakeDetails
     (distance_from_location, direction_from_location, time_hour, magnitude, year, month, day,
