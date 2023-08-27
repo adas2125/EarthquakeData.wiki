@@ -45,6 +45,7 @@ For gaining insight into how the frequency of severe earthquakes have changed ov
 <br>
 <img width="603" alt="asia_2020" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_2020.png">
 <br>
+From these images, there seems to be less earthquakes in Indonesia, Philippines, and Malaysia over the last decade. There seems to also have been a rise in tsunami-triggering events. However, more data will need to be collected to verify these trends.
 
 Below is the breakdown of frequency of severe earthquakes for 2010, 2015, and 2020.
 *   2010: 8 severe earthquakes
