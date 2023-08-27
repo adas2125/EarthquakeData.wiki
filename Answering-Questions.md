@@ -32,6 +32,9 @@ Utilizing the `Explore Mode` in the web app, I answered a slight variation of qu
 
 #### Question 3
 To determine locations that have experienced earthquakes of magnitude greater than 6 that triggered tsunamis, we can use the web app in `Click Mode`. This interactive feature allows users to click anywhere on the map. After clicking on a particular location, markers will appear showing the earthquakes. Blue markers represent earthquakes that triggered tsunamis. Red appears otherwise. Below, I have attached screenshots showing such earthquakes in North America. 
+<br>
+<img width="603" alt="north_american_tsunamis" src="https://github.com/adas2125/EarthquakeData/blob/main/results/na_tsunami.png">
+<br>
 
 #### Question 4
 For gaining insight into how the frequency of severe earthquakes have changed over the last decade, I examined Asia and the years 2010, 2015, and 2020 as case studies. I have shown the results in the format of screenshots below.
