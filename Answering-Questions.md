@@ -24,6 +24,9 @@ From the screenshot, many of the earthquakes in Asia occur in Indonesia, Phillip
 
 #### Question 2
 Utilizing the `Explore Mode` in the web app, I answered a slight variation of question 2, looking for the month in which the most severe earthquakes occured. For my analysis, I looked at Asia and Oceania, since these two regions have the most severe earthquakes. From the results, the number of severe earthquakes are the highest in September in Asia and Oceania with 13 and 10 severe earthquakes reported, respectively. Below, I have provided the exact locations of the earthquakes to add geographic context.
+<img width="603" alt="asia_september" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_september.png">
+<br>
+<img width="603" alt="oceania_september" src="https://github.com/adas2125/EarthquakeData/blob/main/results/oceania_september.png">
 
 #### Question 3
 To determine locations that have experienced earthquakes of magnitude greater than 6 that triggered tsunamis, we can use the web app in `Click Mode`. This interactive feature allows users to click anywhere on the map. After clicking on a particular location, markers will appear showing the earthquakes. Blue markers represent earthquakes that triggered tsunamis. Red appears otherwise. Below, I have attached screenshots showing such earthquakes in North America. 
