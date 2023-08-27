@@ -16,6 +16,7 @@ Utilizing the `Explore Mode` in the web app, I ranked the frequency of severe ea
 *   Antarctica (5 Earthquakes)
 *   Africa (1 Earthquake)
 
+<br>
 <img width="603" alt="asia_earthquakes" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_earthquakes.png">
 <br>
 <img width="603" alt="oceania_earthquakes" src="https://github.com/adas2125/EarthquakeData/blob/main/results/oceania_earthquakes.png">
@@ -24,6 +25,7 @@ From the screenshot, many of the earthquakes in Asia occur in Indonesia, Phillip
 
 #### Question 2
 Utilizing the `Explore Mode` in the web app, I answered a slight variation of question 2, looking for the month in which the most severe earthquakes occured. For my analysis, I looked at Asia and Oceania, since these two regions have the most severe earthquakes. From the results, the number of severe earthquakes are the highest in September in Asia and Oceania with 13 and 10 severe earthquakes reported, respectively. Below, I have provided the exact locations of the earthquakes to add geographic context.
+<br>
 <img width="603" alt="asia_september" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_september.png">
 <br>
 <img width="603" alt="oceania_september" src="https://github.com/adas2125/EarthquakeData/blob/main/results/oceania_september.png">
