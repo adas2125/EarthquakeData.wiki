@@ -47,10 +47,16 @@ From the above code snippet, the actual latitude and longitude are not passed in
 
 #### Possible Use Cases/Scenarios
 If I wanted to find all earthquakes within 500 miles of Florida, I can click the map on Florida, and markers will be displayed. Clicking on the marker will show details about the earthquake such as the location and magnitude. Below is a screenshot of such a use case.
+<br>
+<img width="603" alt="earthquake_erd" src="https://github.com/adas2125/EarthquakeData/blob/main/results/florida.png">
+<br>
 
 ### Exploration Mode (`Explore Mode`)
 #### Important Queries
 Queries are sent to the database using scroll-down menus and text box entries. The user has the option to select a specific continent, month, and year to display earthquakes. The screenshot below shows where the user can specify their search parameters. Users can specify `All Months` if they want to see all earthquakes reguardless of which month they were recorded in. If no `Year` parameter is specified, earthquakes from all years are displayed.
+<br>
+<img width="603" alt="earthquake_erd" src="https://github.com/adas2125/EarthquakeData/blob/main/results/form_submit.png">
+<br>
 
 #### Implementation Details
 Without loss of generality, we consider the case where the user supplies continent, month, and year parameters. When the user hits the `Submit` button, the following request is sent to the server.
@@ -84,3 +90,6 @@ These results are then sent back to the client in JSON format. On the client sid
 
 #### Use Cases
 The primary use cases here are when we are interested in analyzing trends. For example, we can see how earthquake events in a specific continent have changed over the years. We can also analyze this on a monthly basis. Furthermore, we can compare these patterns across continents. Below I have attached a screenshot of all the earthquakes in South America that occurred in February.
+<br>
+<img width="603" alt="earthquake_erd" src="https://github.com/adas2125/EarthquakeData/blob/main/results/sa_feb.png">
+<br>
