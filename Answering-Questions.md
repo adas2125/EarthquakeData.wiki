@@ -16,6 +16,9 @@ Utilizing the `Explore Mode` in the web app, I ranked the frequency of severe ea
 *   Antarctica (5 Earthquakes)
 *   Africa (1 Earthquake)
 
+<img width="603" alt="asia_earthquakes" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_earthquakes.png">
+<br>
+<img width="603" alt="oceania_earthquakes" src="https://github.com/adas2125/EarthquakeData/blob/main/results/oceania_earthquakes.png">
 
 From the screenshot, many of the earthquakes in Asia occur in Indonesia, Phillipines, and Japan. Many of the earthquakes in Oceania occur in the island chain off the coast of Papua New Guinea.
 
