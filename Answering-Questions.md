@@ -38,10 +38,13 @@ To determine locations that have experienced earthquakes of magnitude greater th
 
 #### Question 4
 For gaining insight into how the frequency of severe earthquakes have changed over the last decade, I examined Asia and the years 2010, 2015, and 2020 as case studies. I have shown the results in the format of screenshots below.
-
-
-
-
+<br>
+<img width="603" alt="asia_2010" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_2010.png">
+<br>
+<img width="603" alt="asia_2015" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_2015.png">
+<br>
+<img width="603" alt="asia_2020" src="https://github.com/adas2125/EarthquakeData/blob/main/results/asia_2020.png">
+<br>
 
 Below is the breakdown of frequency of severe earthquakes for 2010, 2015, and 2020.
 *   2010: 8 severe earthquakes
