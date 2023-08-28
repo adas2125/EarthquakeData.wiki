@@ -27,4 +27,5 @@ The above dataset meets the requirements of the assignment. The database consist
   - [Progress Timeline](https://github.com/adas2125/EarthquakeData/wiki/Database-Enhancements---Features-Progress-Timeline)
   - [Project Summary/Enhancement Documentation](https://github.com/adas2125/EarthquakeData/wiki/Project-Summary-and-Enhancement-Documentation)
   - [Answering Questions with Enhanced Features](https://github.com/adas2125/EarthquakeData/wiki/Answering-Questions)
+- [Reflections and Troubleshooting](https://github.com/adas2125/EarthquakeData/wiki/Reflections-and-Troubleshooting)
 - [References](https://github.com/adas2125/EarthquakeData/wiki/References)
