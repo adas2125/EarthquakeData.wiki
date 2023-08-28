@@ -42,7 +42,7 @@ latitude = request.json['latlng']['lat']
             if distance.distance((latitude, longitude), (row[4], row[5])).miles <= float(slider_value):
                 close_earthquakes.append(row)
 ```
-From the above code snippet, the actual latitude and longitude are not passed in to the query, instead, I extract all of the earthquakes and the related attributes, and then filter the results to return the earthquakes within the specified search radius.
+The actual latitude and longitude are not passed in to the query, instead, I extract all of the earthquakes and the related attributes, and then filter the results to return the earthquakes within the specified search radius.
 
 
 #### Possible Use Cases/Scenarios
