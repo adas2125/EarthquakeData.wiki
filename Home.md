@@ -25,6 +25,6 @@ The above dataset meets the requirements of the assignment. The database consist
 - [Executing SQL Queries on Normalized Database](https://github.com/adas2125/EarthquakeData/wiki/Executing-SQL-Query-on-Normalized-DB)
 - Database Project Enhancement
   - [Progress Timeline](https://github.com/adas2125/EarthquakeData/wiki/Database-Enhancements---Features-Progress-Timeline)
-  - [Project Summary/Enhancement Documentation](https://github.com/adas2125/EarthquakeData/wiki/Project-Summary-Enhancement-Documentation)
+  - [Project Summary/Enhancement Documentation](https://github.com/adas2125/EarthquakeData/wiki/Project-Summary-and-Enhancement-Documentation)
   - [Answering Questions with Enhanced Features](https://github.com/adas2125/EarthquakeData/wiki/Answering-Questions)
 - [References](https://github.com/adas2125/EarthquakeData/wiki/References)
