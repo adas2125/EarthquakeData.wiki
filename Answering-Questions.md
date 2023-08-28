@@ -53,5 +53,6 @@ Below is the breakdown of frequency of severe earthquakes for 2010, 2015, and 20
 *   2020: 0 severe earthquakes
 
 
-
+### Reflections
+Decomposing the earthquake dataset into multiple tables allowed for better categorization and understanding of earthquake events. This structure paints a clearer spatial picture of earthquake locations and highlights trends in their occurrences. Key regions of high seismic activity are now more evident, providing insights into areas that are vulnerable to significant earthquakes. Additionally, the markers pinpointing earthquake sites help in identifying the boundaries of potential seismic hotspots.
 
