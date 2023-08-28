@@ -46,6 +46,7 @@
   - Introduced visual enhancements: boundary demarcations and interactive sliders.
 
 #### August 26-28
+- Creating an EC2 instance in AWS to store the web app on an AWS server
 - Testing the App, Debugging, and Documenting Progress
 
 
