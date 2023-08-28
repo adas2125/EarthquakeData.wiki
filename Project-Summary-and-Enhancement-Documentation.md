@@ -86,7 +86,7 @@ cursor.execute('''
                     WHERE con.continent_name = %s AND month = %s AND year = %s;
                 ''', (continent, month, year))
 ```
-These results are then sent back to the client in JSON format. On the client side, I add the markers to the map indicating the locations of the queries earthquake events.
+These results are then sent back to the client in JSON format. On the client side, I add the markers to the map indicating the locations of the queried earthquake events.
 
 #### Use Cases
 The primary use cases here are when we are interested in analyzing trends. For example, we can see how earthquake events in a specific continent have changed over the years. We can also analyze this on a monthly basis. Furthermore, we can compare these patterns across continents. Below I have attached a screenshot of all the earthquakes in South America that occurred in February.
